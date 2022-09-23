@@ -4,6 +4,7 @@ De opdracht was om een overzichtpagina met alle visitekaartjes van de studenten 
 <h2>Ontwerpen</h2>
 Ik ben begonnen met het maken van verschillende schetsen individueel. Uiteindelijk hebben wij alle schetsen van de teamleden naast elkaar gelegd en één idee uitgekozen. Het idee is dat alle visitekaartjes samen een kaartspel vormen. De visitekaartjes zijn onderaan de pagina verzameld op een rij en door te klikken op een kaart ga je naar het visitekaartje van een student uit squad A. Ik heb mij voornamelijk gericht op het design en het kleurgebruik en het structureren van de code. 
 
+<br>
 ![191831950-31037305-7ff0-467a-bfb9-1d867dce5112](https://user-images.githubusercontent.com/112857444/191935489-59d2a0ec-3e5a-4211-9b8e-e1f6265f8aff.jpeg)
 
 
