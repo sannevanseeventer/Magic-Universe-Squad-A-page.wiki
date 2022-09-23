@@ -1,5 +1,5 @@
 
-<h2>Squad A; overzichtspagina</h2>
+<h2>Opdracht 2; overzichtspagina</h2>
 
 Voor de tweede opdracht zijn medestudenten en ik bezig geweest met het maken van een overzichtspagina van alle persoonlijke online visitekaartjes van de studenten in squad A. Hieronder zie je een screenshot van de voorkant van de overzichtspagina.
 
